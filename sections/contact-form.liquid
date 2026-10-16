@@ -1,0 +1,207 @@
+{{ 'section-contact-form.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+  .novora-contact-card--{{ section.id }} {
+    background: {{ section.settings.card_bg | default: '#ffffff' }};
+  }
+
+  .novora-contact-card--{{ section.id }} .novora-email-btn {
+    background-color: {{ section.settings.button_bg_color | default: '#051136' }};
+    color: {{ section.settings.button_text_color | default: '#ffffff' }};
+  }
+
+  .novora-contact-card--{{ section.id }} .novora-email-btn:hover {
+    background-color: {{ section.settings.button_hover_bg | default: '#1a1f73' }};
+    color: {{ section.settings.button_hover_text | default: '#ffffff' }};
+  }
+{%- endstyle -%}
+
+<div class="color-{{ section.settings.color_scheme }} gradient section-{{ section.id }}-padding modern-contact-section">
+  <div class="page-width modern-contact-wrapper">
+    
+    <div class="novora-contact-card novora-contact-card--{{ section.id }} {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+      
+      <div class="novora-contact-icon-wrapper">
+        <div class="novora-contact-icon-bubble">
+          <svg class="novora-contact-svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </div>
+      </div>
+
+      <div class="novora-contact-header">
+        <h1 class="novora-contact-title">
+          {{ section.settings.heading | default: 'Contact Us' }}
+        </h1>
+        <p class="novora-contact-subtitle">
+          {%- if section.settings.sub_heading != blank -%}
+            {{ section.settings.sub_heading }}
+          {%- else -%}
+            Have questions, feedback, or need support with your order? Reach out to us directly at our official email.
+          {%- endif -%}
+        </p>
+      </div>
+
+      <div class="novora-email-box">
+        <span class="novora-email-label">Official Support Email</span>
+        <div class="novora-email-inner">
+          <a href="mailto:{{ section.settings.contact_email | default: 'Novoraa.shop@gmail.com' }}" class="novora-email-address">
+            {{ section.settings.contact_email | default: 'Novoraa.shop@gmail.com' }}
+          </a>
+          <button type="button" class="novora-copy-btn" id="novoraCopyBtn-{{ section.id }}" aria-label="Copy email address" onclick="navigator.clipboard.writeText('{{ section.settings.contact_email | default: 'Novoraa.shop@gmail.com' }}').then(function(){var btn=document.getElementById('novoraCopyBtn-{{ section.id }}');var orig=btn.innerHTML;btn.innerHTML='<svg width=\'15\' height=\'15\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2\'><polyline points=\'20 6 9 17 4 12\'></polyline></svg> Copied!';setTimeout(function(){btn.innerHTML=orig;},2000);})">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+              <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+            </svg>
+            <span>Copy</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="novora-action-row">
+        <a href="mailto:{{ section.settings.contact_email | default: 'Novoraa.shop@gmail.com' }}" class="novora-email-btn">
+          <span>{{ section.settings.button_label | default: 'Email Us Directly' }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <div class="novora-contact-footer">
+        <div class="novora-trust-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <span>Fast reply &bull; Typically within 24 hours</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Contact Card",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer", "custom.popup"]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "default": "Contact Us",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "sub_heading",
+      "default": "Have questions, feedback, or need support with your order? Reach out to us directly at our official email.",
+      "label": "Subheading"
+    },
+    {
+      "type": "text",
+      "id": "contact_email",
+      "default": "Novoraa.shop@gmail.com",
+      "label": "Contact Email Address"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "default": "Email Us Directly",
+      "label": "Button Label"
+    },
+    {
+      "type": "header",
+      "content": "Card Styling"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Card Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_color",
+      "label": "Button Background Color",
+      "default": "#051136"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_bg",
+      "label": "Button Hover Background",
+      "default": "#1a1f73"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_text",
+      "label": "Button Hover Text",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "Section Padding & Scheme"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Section Background Scheme",
+      "default": "background-1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top Padding",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom Padding",
+      "default": 64
+    }
+  ],
+  "presets": [
+    {
+      "name": "Contact Card"
+    }
+  ]
+}
+{% endschema %}

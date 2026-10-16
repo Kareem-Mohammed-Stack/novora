@@ -1,0 +1,154 @@
+{% comment %}
+  Renders a standard dropdown style menu for the header.
+
+  Usage:
+  {% render 'header-dropdown-menu' %}
+{% endcomment %}
+
+<nav class="header__inline-menu">
+  <ul class="list-menu list-menu--inline" role="list">
+    {%- assign has_categories_nav = false -%}
+    {%- assign has_all_products_link = false -%}
+    {%- for link in section.settings.menu.links -%}
+      {%- assign nav_key = link.title | handleize -%}
+      {%- assign is_all_products_link = false -%}
+      {%- if link.url == routes.all_products_collection_url or nav_key == 'all-products' or nav_key == 'all' -%}
+        {%- assign is_all_products_link = true -%}
+        {%- assign has_all_products_link = true -%}
+      {%- endif -%}
+      {%- unless is_all_products_link -%}
+        {%- if link.url contains '/collections/' or nav_key == 'categories' or nav_key == 'category' or nav_key == 'collections' or nav_key == 'collection' -%}
+          {%- continue -%}
+        {%- endif -%}
+      {%- endunless -%}
+      <li>
+        {%- liquid
+          assign is_categories_link = false
+          assign categories_key = link.title | handleize
+          if categories_key == 'categories' or categories_key == 'category' or categories_key == 'collections' or categories_key == 'collection'
+            assign is_categories_link = true
+            assign has_categories_nav = true
+          endif
+        -%}
+        {%- if link.links != blank or is_categories_link -%}
+          <header-menu>
+            <details id="Details-HeaderMenu-{{ forloop.index }}">
+              <summary
+                id="HeaderMenu-{{ link.handle }}"
+                class="header__menu-item list-menu__item link focus-inset"
+              >
+                <span
+                  {%- if link.child_active %}
+                    class="header__active-menu-item"
+                  {% endif %}
+                >
+                  {{- link.title | escape -}}
+                </span>
+                {% render 'icon-caret' %}
+              </summary>
+              <ul
+                id="HeaderMenu-MenuList-{{ forloop.index }}"
+                class="header__submenu list-menu list-menu--disclosure color-{{ section.settings.menu_color_scheme }} gradient caption-large motion-reduce global-settings-popup{% if is_categories_link %} orca-categories-dropdown{% endif %}"
+                role="list"
+                tabindex="-1"
+              >
+                {%- if is_categories_link -%}
+                  {% render 'header-all-collection-items', style: 'dropdown', parent_handle: link.handle %}
+                {%- else -%}
+                {%- for childlink in link.links -%}
+                  {%- if childlink.url contains '/collections/' -%}
+                    {%- continue -%}
+                  {%- endif -%}
+                  <li>
+                    {%- if childlink.links == blank -%}
+                      <a
+                        id="HeaderMenu-{{ link.handle }}-{{ childlink.handle }}"
+                        href="{{ childlink.url }}"
+                        class="header__menu-item list-menu__item link link--text focus-inset caption-large{% if childlink.current %} list-menu__item--active{% endif %}"
+                        {% if childlink.current %}
+                          aria-current="page"
+                        {% endif %}
+                      >
+                        {{ childlink.title | escape }}
+                      </a>
+                    {%- else -%}
+                      <details id="Details-HeaderSubMenu-{{ link.handle }}-{{ childlink.handle }}">
+                        <summary
+                          id="HeaderMenu-{{ link.handle }}-{{ childlink.handle }}"
+                          class="header__menu-item link link--text list-menu__item focus-inset caption-large"
+                        >
+                          <span>{{ childlink.title | escape }}</span>
+                          {% render 'icon-caret' %}
+                        </summary>
+                        <ul
+                          id="HeaderMenu-SubMenuList-{{ link.handle }}-{{ childlink.handle }}-{{ grandchildlink.handle }}"
+                          class="header__submenu list-menu motion-reduce"
+                        >
+                          {%- for grandchildlink in childlink.links -%}
+                            {%- if grandchildlink.url contains '/collections/' -%}
+                              {%- continue -%}
+                            {%- endif -%}
+                            <li>
+                              <a
+                                id="HeaderMenu-{{ link.handle }}-{{ childlink.handle }}-{{ grandchildlink.handle }}"
+                                href="{{ grandchildlink.url }}"
+                                class="header__menu-item list-menu__item link link--text focus-inset caption-large{% if grandchildlink.current %} list-menu__item--active{% endif %}"
+                                {% if grandchildlink.current %}
+                                  aria-current="page"
+                                {% endif %}
+                              >
+                                {{ grandchildlink.title | escape }}
+                              </a>
+                            </li>
+                          {%- endfor -%}
+                        </ul>
+                      </details>
+                    {%- endif -%}
+                  </li>
+                {%- endfor -%}
+                {%- endif -%}
+              </ul>
+            </details>
+          </header-menu>
+        {%- else -%}
+          <a
+            id="HeaderMenu-{{ link.handle }}"
+            href="{{ link.url }}"
+            class="header__menu-item list-menu__item link link--text focus-inset"
+            {% if link.current %}
+              aria-current="page"
+            {% endif %}
+          >
+            <span
+              {%- if link.current %}
+                class="header__active-menu-item"
+              {% endif %}
+            >
+              {{- link.title | escape -}}
+            </span>
+          </a>
+        {%- endif -%}
+      </li>
+    {%- endfor -%}
+    {%- unless has_all_products_link -%}
+      <li>
+        <a
+          id="HeaderMenu-all-products"
+          href="{{ routes.all_products_collection_url }}"
+          class="header__menu-item list-menu__item link link--text focus-inset"
+          {% if request.page_type == 'collection' and collection.handle == 'all' %}
+            aria-current="page"
+          {% endif %}
+        >
+          <span
+            {% if request.page_type == 'collection' and collection.handle == 'all' %}
+              class="header__active-menu-item"
+            {% endif %}
+          >
+            All Products
+          </span>
+        </a>
+      </li>
+    {%- endunless -%}
+  </ul>
+</nav>

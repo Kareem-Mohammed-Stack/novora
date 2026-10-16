@@ -1,0 +1,796 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "8501c1ae-8c44-4ae6-9462-f5b4f385fe40": {
+      "type": "slideshow",
+      "blocks": {
+        "template--21513975202099__8501c1ae-8c44-4ae6-9462-f5b4f385fe40-slide-1": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/WhatsApp_Image_2026-07-05_at_6.08.35_PM_2.jpg",
+            "image_mob": "shopify://shop_images/movoraa.jpg",
+            "caption": "",
+            "block_cap_size": 20,
+            "cap_color": "#000000",
+            "heading": "",
+            "block_head_size-2": 64,
+            "block_head_size-mobile": 36,
+            "block_head_line": 1,
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "Shop Now",
+            "link": "shopify://collections/all",
+            "link-2": "shopify://collections/all",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-1",
+            "text_alignment_mobile": "center",
+            "mobile_box_align": "center",
+            "mobile_text_spacing": 0
+          }
+        }
+      },
+      "block_order": [
+        "template--21513975202099__8501c1ae-8c44-4ae6-9462-f5b4f385fe40-slide-1"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "banner_border": 0,
+        "slide_height": "adapt_image",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "hide_navigation": false,
+        "change_slides_speed": 5,
+        "show_text_below": false,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "collection_list_home": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_1": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "electronics"
+          }
+        },
+        "collection_2": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "cosmetics"
+          }
+        },
+        "collection_3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "dailly-essentials"
+          }
+        },
+        "collection_4": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "health"
+          }
+        },
+        "collection_5": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "kids"
+          }
+        },
+        "collection_6": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "pets"
+          }
+        },
+        "collection_7": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "supplements"
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3",
+        "collection_4",
+        "collection_5",
+        "collection_6",
+        "collection_7"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Explore the [[store]]",
+        "show_all_collections": false,
+        "layout_style": "standard",
+        "view_all_label": "View All Collections",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "image_radius": 0,
+        "card_corner_radius": 12,
+        "show_card_button": true,
+        "card_button_label": "Shop Now",
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "subtitle_center": true,
+        "show_arrow": false,
+        "show_view_all": true,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 48,
+        "padding_bottom": 56
+      }
+    },
+    "featured_collection_4kVWe8": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".collection__view-all .button {--color-button: 5, 17, 54; --color-button-text: 255, 255, 255;}",
+        ".quick-add__submit {--color-button: 5, 17, 54; --color-button-text: 255, 255, 255;}"
+      ],
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "title": "Best Sellers",
+        "description": "",
+        "collection_text_alignment": "center",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "all",
+        "show_collection_image": false,
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "navigation_on_desk": true,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": false,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "show_scroll_tags": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 14,
+        "enable_quick_add": true,
+        "show_secondary_add": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "navigation_on_mobile": true,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "rich_text_qQUy8k": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_gUjRhA": {
+          "type": "heading",
+          "settings": {
+            "heading": "All products",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gUjRhA"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 24
+      }
+    },
+    "custom_liquid_Y7E3Yt": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\n.promo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 1600px; margin: auto; padding: 0 20px; }\n.promo-card { display: block; overflow: hidden; border-radius: 12px; transition: 0.4s; }\n.promo-card img { width: 100%; display: block; transition: 0.4s; border-radius: 12px; }\n.promo-card:hover img { transform: scale(1.03); }\n@media screen and (max-width: 749px) {\n  .promo-grid { grid-template-columns: 1fr; gap: 16px; padding: 0 16px; }\n}\n</style>\n<div class=\"promo-grid\">\n    <a href=\"/collections/kids\" class=\"promo-card\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0599/0848/9274/files/02_jpg.jpg?v=1783429285\" alt=\"Best Seller\">\n    </a>\n    <a href=\"/collections/kids\" class=\"promo-card\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0599/0848/9274/files/01_jpg.jpg?v=1783429285\" alt=\"New Arrival\">\n    </a>\n</div>",
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 52
+      }
+    },
+    "featured_product_pNbQEH": {
+      "type": "featured-product",
+      "blocks": {
+        "text_kccpke": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "",
+            "text_style": "uppercase"
+          }
+        },
+        "title_cePDgT": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_XAkNN7": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size_2": 1,
+            "badge_size": 14,
+            "sale_price_color": "#051136",
+            "badge_price": "#ffffff",
+            "badge_bg": "#5900ff",
+            "badge_border": "#051136",
+            "price_bold": false,
+            "price_bold_2": false,
+            "badge_hide": false,
+            "taxes_hide": false,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker_BtXMtY": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatchType": "color",
+            "optionName": "Color",
+            "swatchStyle": "round",
+            "swatchSize": 30,
+            "swatchHeight": 30
+          }
+        },
+        "quantity_selector_rwNnNX": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_Mxy8CL": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        }
+      },
+      "block_order": [
+        "text_kccpke",
+        "title_cePDgT",
+        "price_XAkNN7",
+        "variant_picker_BtXMtY",
+        "quantity_selector_rwNnNX",
+        "buy_buttons_Mxy8CL"
+      ],
+      "custom_css": [
+        ".price .price-item--sale {color: #051136;}",
+        ".product-form__submit {--color-button: 5, 17, 54; --color-button-text: 255, 255, 255; grid-column: 1 / -1; width: 100%;}",
+        ".product-form__buttons .shopify-payment-button { grid-column: 1 / -1; width: 100%; text-align: center; }",
+        "shopify-accelerated-checkout, more-payment-options-link { display: block; width: 100%; text-align: center; }",
+        ".shopify-payment-button__more-options { display: inline-block; width: auto; }"
+      ],
+      "name": "t:sections.featured-product.presets.name",
+      "settings": {
+        "product": "novoraawooden-magnetic-fishing-game-for-kids",
+        "color_scheme": "background-1",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "962d8799-4c96-4dff-a9b1-1d205810a85c": {
+      "type": "lumin-grids",
+      "disabled": true,
+      "settings": {
+        "video_border": 0,
+        "zoom_hover": true,
+        "loading_color": "#f2f2f2",
+        "grid_gap": 8,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "margin_top": 0,
+        "margin_bottom": 40
+      }
+    },
+    "c18aac23-6734-44b2-9bac-a12c89451461": {
+      "type": "rich-text",
+      "blocks": {
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Product Reviews and Ratings",
+            "heading_size": "h1"
+          }
+        },
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Display customer reviews and ratings to highlight the experiences of previous buyers. Make sure to include star ratings, written reviews, and the option for visitors to leave their feedback.</p>"
+          }
+        },
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-button-1": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-heading-1",
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-text-1",
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-button-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 68,
+        "padding_bottom": 0
+      }
+    },
+    "ce80fbd5-16e8-4f22-b171-7b093ecf87a6": {
+      "type": "lumin-grids",
+      "blocks": {
+        "template--21513975202099__ce80fbd5-16e8-4f22-b171-7b093ecf87a6-text-1": {
+          "type": "text",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "25",
+            "small_hide": false,
+            "show_border": false,
+            "border_color": "#eeeeee",
+            "padding_size": 24,
+            "padding_size_mobile": 20,
+            "padding_left_mobile": 20,
+            "text_border": 0,
+            "bg_color": "#ffffff",
+            "icon_size": 50,
+            "icon_corner": 100,
+            "head": "★★★★★",
+            "use_body_font": false,
+            "head_color": "#ff7e8d",
+            "head_size_d": 18,
+            "head_size_m": 18,
+            "margin_bottom": 15,
+            "subtitle": "<p><strong>Love it so much -  </strong>\"Here you could write the review and opinion from the person above.\"<em><strong>-Sofia R.</strong></em></p>",
+            "text_color": "#1f1d24",
+            "text_size_d": 16,
+            "text_size_m": 14,
+            "button-text": "",
+            "show_secondary": false,
+            "button_link": "",
+            "image_content_position": "middle-center",
+            "desktop_content_alignment": "center",
+            "grid-url": ""
+          }
+        },
+        "f44cb807-4839-42d1-b7ef-213b67d51316": {
+          "type": "text",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "25",
+            "small_hide": false,
+            "show_border": false,
+            "border_color": "#eeeeee",
+            "padding_size": 24,
+            "padding_size_mobile": 20,
+            "padding_left_mobile": 20,
+            "text_border": 0,
+            "bg_color": "#ffffff",
+            "icon_size": 50,
+            "icon_corner": 100,
+            "head": "★★★★★",
+            "use_body_font": false,
+            "head_color": "#ff7e8d",
+            "head_size_d": 18,
+            "head_size_m": 18,
+            "margin_bottom": 15,
+            "subtitle": "<p><strong>Perfect! - </strong>\"Here you could write the review and opinion from the person above.\"<em><strong>-Marta K.</strong></em></p>",
+            "text_color": "#1f1d24",
+            "text_size_d": 16,
+            "text_size_m": 14,
+            "button-text": "",
+            "show_secondary": false,
+            "button_link": "",
+            "image_content_position": "middle-center",
+            "desktop_content_alignment": "center",
+            "grid-url": ""
+          }
+        },
+        "7d27a2d2-446b-41e3-8e1b-cc0e052b52d9": {
+          "type": "text",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "25",
+            "small_hide": false,
+            "show_border": false,
+            "border_color": "#eeeeee",
+            "padding_size": 24,
+            "padding_size_mobile": 20,
+            "padding_left_mobile": 20,
+            "text_border": 0,
+            "bg_color": "#ffffff",
+            "icon_size": 50,
+            "icon_corner": 100,
+            "head": "★★★★★",
+            "use_body_font": false,
+            "head_color": "#ff7e8d",
+            "head_size_d": 18,
+            "head_size_m": 18,
+            "margin_bottom": 15,
+            "subtitle": "<p><strong>Exceeded my expectations! -  </strong>\"Here you could write the review and opinion from the person above.\"<em><strong>-Sara J.</strong></em></p>",
+            "text_color": "#1f1d24",
+            "text_size_d": 16,
+            "text_size_m": 14,
+            "button-text": "",
+            "show_secondary": false,
+            "button_link": "",
+            "image_content_position": "middle-center",
+            "desktop_content_alignment": "center",
+            "grid-url": ""
+          }
+        },
+        "074430d7-324d-41c4-9f12-75e94373ea0f": {
+          "type": "text",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "25",
+            "small_hide": false,
+            "show_border": false,
+            "border_color": "#eeeeee",
+            "padding_size": 24,
+            "padding_size_mobile": 20,
+            "padding_left_mobile": 20,
+            "text_border": 0,
+            "bg_color": "#ffffff",
+            "icon_size": 50,
+            "icon_corner": 100,
+            "head": "★★★★★",
+            "use_body_font": false,
+            "head_color": "#ff7e8d",
+            "head_size_d": 18,
+            "head_size_m": 18,
+            "margin_bottom": 15,
+            "subtitle": "<p><strong>Highly recommended </strong>- <strong> </strong>\"Here you could write the review and opinion from the person above.\"<em><strong>-Wendy W.</strong></em></p>",
+            "text_color": "#1f1d24",
+            "text_size_d": 16,
+            "text_size_m": 14,
+            "button-text": "",
+            "show_secondary": false,
+            "button_link": "",
+            "image_content_position": "middle-center",
+            "desktop_content_alignment": "center",
+            "grid-url": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--21513975202099__ce80fbd5-16e8-4f22-b171-7b093ecf87a6-text-1",
+        "f44cb807-4839-42d1-b7ef-213b67d51316",
+        "7d27a2d2-446b-41e3-8e1b-cc0e052b52d9",
+        "074430d7-324d-41c4-9f12-75e94373ea0f"
+      ],
+      "disabled": true,
+      "settings": {
+        "video_border": 6,
+        "zoom_hover": true,
+        "loading_color": "#f2f2f2",
+        "grid_gap": 8,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "margin_top": 0,
+        "margin_bottom": 36
+      }
+    },
+    "orca_testimonials": {
+      "type": "orca-testimonials",
+      "blocks": {
+        "testimonial_1": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "title": "",
+            "text": "<p>Unmatched quality and super fast shipping. Love it!</p>",
+            "author_name": "Sophia R.",
+            "author_location": "Verified Buyer • Los Angeles",
+            "avatar_initials": "SR",
+            "avatar_color": "#051136"
+          }
+        },
+        "testimonial_2": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "title": "",
+            "text": "<p>Support replied in minutes. Arrived in pristine condition.</p>",
+            "author_name": "Marcus D.",
+            "author_location": "Verified Buyer • Austin",
+            "avatar_initials": "MD",
+            "avatar_color": "#051136"
+          }
+        },
+        "testimonial_3": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "title": "",
+            "text": "<p>Worth every penny. Premium finish, fast delivery.</p>",
+            "author_name": "Elena K.",
+            "author_location": "Verified Buyer • Toronto",
+            "avatar_initials": "EK",
+            "avatar_color": "#051136"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1",
+        "testimonial_2",
+        "testimonial_3"
+      ],
+      "settings": {
+        "badge": "Reviews",
+        "heading": "Loved by customers",
+        "heading_size": "h1",
+        "description": "<p>Real notes from people who shop with us.</p>",
+        "show_rating_summary": false,
+        "rating_score": "4.9",
+        "rating_subtext": "Based on 2,500+ verified customer reviews",
+        "rows": "2",
+        "speed": 45,
+        "pause_on_hover": true,
+        "show_verified_badge": true,
+        "show_trust_bar": false,
+        "trust_1": "100% Genuine Reviews",
+        "trust_2": "Shipping takes around 14 business days. All orders include tracked shipping.",
+        "trust_3": "14-Day Returns",
+        "color_scheme": "background-1",
+        "accent_color": "#051136",
+        "star_color": "#ffb800",
+        "padding_top": 56,
+        "padding_bottom": 56
+      }
+    },
+    "customer_reviews_main": {
+      "type": "customer-reviews",
+      "blocks": {
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "“Absolutely in love with this!”",
+            "review_text": "<p>The quality is simply unmatched! Shipping was super fast and the product exceeded all my expectations. My friends keep asking where I got it.</p>",
+            "author_name": "Sophia R.",
+            "author_location": "Verified Buyer • Los Angeles, CA",
+            "avatar_initials": "SR",
+            "avatar_color": "#ff7e8d",
+            "date": "Yesterday",
+            "product_title": "Verified Purchase"
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "“Top tier customer service & quality”",
+            "review_text": "<p>I had a question about my tracking and customer support answered within minutes. The item arrived in pristine condition and looks even better in person.</p>",
+            "author_name": "Marcus D.",
+            "author_location": "Verified Buyer • Austin, TX",
+            "avatar_initials": "MD",
+            "avatar_color": "#6366f1",
+            "date": "3 days ago",
+            "product_title": "Verified Purchase"
+          }
+        },
+        "review_3": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "“10/10 Highly recommended!”",
+            "review_text": "<p>Was skeptical at first but this is 100% worth every penny. Premium finish, durable build, and lightning-fast delivery. Already planning my next purchase!</p>",
+            "author_name": "Elena K.",
+            "author_location": "Verified Buyer • Toronto, Canada",
+            "avatar_initials": "EK",
+            "avatar_color": "#10b981",
+            "date": "5 days ago",
+            "product_title": "Verified Purchase"
+          }
+        }
+      },
+      "block_order": [
+        "review_1",
+        "review_2",
+        "review_3"
+      ],
+      "disabled": true,
+      "settings": {
+        "badge": "CUSTOMER EXPERIENCES",
+        "heading": "Loved by [Thousands] of Happy Customers",
+        "heading_size": "h1",
+        "description": "<p>See why thousands of customers choose us for quality, style, and exceptional service.</p>",
+        "heading_alignment": "center",
+        "show_rating_summary": true,
+        "rating_score": "4.9",
+        "rating_subtext": "Based on 2,500+ verified customer reviews",
+        "layout": "grid",
+        "columns_desktop": "3",
+        "corner_radius": 16,
+        "show_verified_badge": true,
+        "show_date": true,
+        "show_trust_bar": true,
+        "trust_1": "100% Genuine Reviews",
+        "trust_2": "Shipping takes around 14 business days. All orders include tracked shipping.",
+        "trust_3": "14-Day Returns",
+        "color_scheme": "background-1",
+        "custom_card_bg": "",
+        "custom_card_border": "",
+        "custom_star_color": "#ffb800",
+        "custom_accent_color": "",
+        "padding_top": 48,
+        "padding_bottom": 56
+      }
+    },
+    "faq_main": {
+      "type": "faq",
+      "blocks": {
+        "faq_q1": {
+          "type": "question",
+          "settings": {
+            "heading": "How long does shipping take?",
+            "answer": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "category": "Shipping",
+            "icon": "none",
+            "page": "",
+            "open_by_default": true
+          }
+        },
+        "faq_q2": {
+          "type": "question",
+          "settings": {
+            "heading": "What is your return policy?",
+            "answer": "<p>You can return unused items in their original packaging within 14 days of delivery. Approved refunds go back to your original payment method within 14 days.</p>",
+            "category": "Returns",
+            "icon": "none",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "faq_q3": {
+          "type": "question",
+          "settings": {
+            "heading": "How do I start a return?",
+            "answer": "<p>Email us at <a href=\"mailto:Novoraa.shop@gmail.com\">Novoraa.shop@gmail.com</a> with your order number and we'll guide you through the next steps.</p>",
+            "category": "Returns",
+            "icon": "none",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "faq_q4": {
+          "type": "question",
+          "settings": {
+            "heading": "How do I track my order?",
+            "answer": "<p>Once your order ships, you'll receive an email with your tracking number and a tracking link.</p>",
+            "category": "Shipping",
+            "icon": "none",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "faq_q5": {
+          "type": "question",
+          "settings": {
+            "heading": "Which payment methods do you accept?",
+            "answer": "<p>We accept major credit and debit cards, PayPal, Apple Pay, Google Pay, and Shop Pay.</p>",
+            "category": "Payment",
+            "icon": "none",
+            "page": "",
+            "open_by_default": false
+          }
+        },
+        "faq_q6": {
+          "type": "question",
+          "settings": {
+            "heading": "How do I contact the store?",
+            "answer": "<p>Email us at <a href=\"mailto:Novoraa.shop@gmail.com\">Novoraa.shop@gmail.com</a> or use our <a href=\"/pages/contact\">Contact page</a>.</p>",
+            "category": "Support",
+            "icon": "none",
+            "page": "",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "faq_q1",
+        "faq_q2",
+        "faq_q3",
+        "faq_q4",
+        "faq_q5",
+        "faq_q6"
+      ],
+      "settings": {
+        "badge": "Help",
+        "heading": "Questions, answered",
+        "heading_size": "h1",
+        "description": "<p>Shipping, returns, and ordering — the essentials.</p>",
+        "heading_alignment": "center",
+        "layout": "one-column",
+        "accordion_style": "card",
+        "design": "minimal",
+        "accordion_behavior": "single",
+        "icon_style": "plus",
+        "corner_radius": 14,
+        "enable_search": false,
+        "search_placeholder": "Search frequently asked questions...",
+        "enable_categories": false,
+        "show_category_badge": false,
+        "enable_faq_schema": true,
+        "color_scheme": "background-1",
+        "custom_card_bg": "",
+        "custom_active_bg": "",
+        "custom_accent_color": "",
+        "custom_heading_color": "",
+        "custom_answer_color": "",
+        "custom_support_bg": "",
+        "padding_top": 48,
+        "padding_bottom": 56
+      }
+    }
+  },
+  "order": [
+    "8501c1ae-8c44-4ae6-9462-f5b4f385fe40",
+    "collection_list_home",
+    "featured_collection_4kVWe8",
+    "rich_text_qQUy8k",
+    "custom_liquid_Y7E3Yt",
+    "featured_product_pNbQEH",
+    "962d8799-4c96-4dff-a9b1-1d205810a85c",
+    "c18aac23-6734-44b2-9bac-a12c89451461",
+    "ce80fbd5-16e8-4f22-b171-7b093ecf87a6",
+    "orca_testimonials",
+    "customer_reviews_main",
+    "faq_main"
+  ]
+}

@@ -1,0 +1,197 @@
+/* Novora Modern Contact Card */
+
+.modern-contact-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modern-contact-wrapper {
+  width: 100%;
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+.novora-contact-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 44px 36px;
+  border: 1px solid rgba(5, 17, 54, 0.08);
+  box-shadow: 0 16px 40px -12px rgba(5, 17, 54, 0.08), 0 2px 6px rgba(5, 17, 54, 0.03);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+@media screen and (max-width: 600px) {
+  .novora-contact-card {
+    padding: 32px 20px;
+    border-radius: 20px;
+  }
+}
+
+.novora-contact-icon-wrapper {
+  margin-bottom: 20px;
+}
+
+.novora-contact-icon-bubble {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #051136;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(5, 17, 54, 0.18);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.novora-contact-card:hover .novora-contact-icon-bubble {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(5, 17, 54, 0.24);
+}
+
+.novora-contact-header {
+  margin-bottom: 26px;
+  max-width: 440px;
+}
+
+.novora-contact-title {
+  margin: 0 0 10px 0;
+  font-size: clamp(26px, 3.5vw, 34px);
+  font-weight: 700;
+  line-height: 1.25;
+  color: #051136;
+  letter-spacing: -0.5px;
+}
+
+.novora-contact-subtitle {
+  font-size: 15px;
+  line-height: 1.55;
+  color: rgba(31, 29, 36, 0.7);
+  margin: 0;
+}
+
+.novora-email-box {
+  width: 100%;
+  background: #f8f9fc;
+  border: 1px solid rgba(5, 17, 54, 0.09);
+  border-radius: 14px;
+  padding: 14px 18px;
+  margin-bottom: 22px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.novora-email-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: rgba(5, 17, 54, 0.55);
+  margin-bottom: 6px;
+}
+
+.novora-email-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.novora-email-address {
+  font-size: 17px;
+  font-weight: 600;
+  color: #051136;
+  text-decoration: none;
+  word-break: break-all;
+  transition: color 0.2s ease;
+}
+
+.novora-email-address:hover {
+  color: #ff7e8d;
+}
+
+.novora-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: #ffffff;
+  border: 1px solid rgba(5, 17, 54, 0.12);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #051136;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.novora-copy-btn:hover {
+  background: #051136;
+  color: #ffffff;
+  border-color: #051136;
+}
+
+.novora-action-row {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.novora-email-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 52px;
+  padding: 0 24px;
+  background: #051136;
+  color: #ffffff;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: 0.3px;
+  box-shadow: 0 4px 14px rgba(5, 17, 54, 0.18);
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+.novora-email-btn:hover {
+  background: #1a1f73;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(5, 17, 54, 0.28);
+}
+
+.novora-email-btn svg {
+  transition: transform 0.25s ease;
+}
+
+.novora-email-btn:hover svg {
+  transform: translateX(4px);
+}
+
+.novora-contact-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba(31, 29, 36, 0.6);
+}
+
+.novora-trust-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}

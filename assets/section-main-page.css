@@ -1,0 +1,158 @@
+.page-title {
+  margin-top: 0;
+}
+
+.main-page-title {
+  margin-bottom: 3rem;
+}
+
+@media screen and (min-width: 750px) {
+  .main-page-title {
+    margin-bottom: 4rem;
+  }
+}
+
+.page-placeholder-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.page-placeholder {
+  width: 52.5rem;
+  height: 52.5rem;
+}
+
+/* Shopify Policies - Large & Readable Typography */
+.shopify-policy__container {
+  max-width: 920px !important;
+  margin: 0 auto !important;
+  padding: 2rem 1.5rem 4rem 1.5rem !important;
+  box-sizing: border-box;
+}
+
+.shopify-policy__title {
+  text-align: left;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid rgba(5, 17, 54, 0.08);
+}
+
+.shopify-policy__title h1 {
+  font-size: clamp(32px, 4.5vw, 46px) !important;
+  font-weight: 800 !important;
+  color: #051136 !important;
+  margin: 0 0 12px 0 !important;
+  line-height: 1.25 !important;
+  letter-spacing: -0.5px !important;
+}
+
+.shopify-policy__body {
+  color: #1f1d24 !important;
+  font-size: 19px !important;
+  line-height: 1.85 !important;
+}
+
+.shopify-policy__body h2,
+.shopify-policy__body .rte h2 {
+  font-size: clamp(22px, 3vw, 28px) !important;
+  font-weight: 800 !important;
+  color: #051136 !important;
+  margin: 2.5rem 0 1rem 0 !important;
+  line-height: 1.35 !important;
+  letter-spacing: -0.3px !important;
+}
+
+.shopify-policy__body h3,
+.shopify-policy__body .rte h3 {
+  font-size: 22px !important;
+  font-weight: 700 !important;
+  color: #051136 !important;
+  margin: 2rem 0 0.85rem 0 !important;
+}
+
+.shopify-policy__body p,
+.shopify-policy__body .rte p {
+  font-size: 19px !important;
+  line-height: 1.85 !important;
+  color: #24222a !important;
+  margin-bottom: 1.25rem !important;
+}
+
+.shopify-policy__body ul,
+.shopify-policy__body ol,
+.shopify-policy__body .rte ul,
+.shopify-policy__body .rte ol {
+  margin: 1rem 0 1.5rem 1.5rem !important;
+  padding: 0 !important;
+}
+
+.shopify-policy__body li,
+.shopify-policy__body .rte li {
+  font-size: 18.5px !important;
+  line-height: 1.85 !important;
+  color: #24222a !important;
+  margin-bottom: 12px !important;
+}
+
+.shopify-policy__body strong,
+.shopify-policy__body b,
+.shopify-policy__body .rte strong,
+.shopify-policy__body .rte b {
+  font-weight: 700 !important;
+  color: #051136 !important;
+}
+
+.shopify-policy__body a,
+.shopify-policy__body .rte a {
+  color: #051136 !important;
+  font-weight: 700 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+  text-decoration-thickness: 2px !important;
+  transition: color 0.2s ease !important;
+}
+
+.shopify-policy__body a:hover,
+.shopify-policy__body .rte a:hover {
+  color: #ff7e8d !important;
+}
+
+@media screen and (max-width: 768px) {
+  .shopify-policy__container {
+    padding: 1.5rem 1rem 3rem 1rem !important;
+  }
+
+  .shopify-policy__title h1 {
+    font-size: 30px !important;
+  }
+
+  .shopify-policy__body {
+    font-size: 17.5px !important;
+    line-height: 1.8 !important;
+  }
+
+  .shopify-policy__body h2,
+  .shopify-policy__body .rte h2 {
+    font-size: 22px !important;
+    margin: 2rem 0 0.85rem 0 !important;
+  }
+
+  .shopify-policy__body h3,
+  .shopify-policy__body .rte h3 {
+    font-size: 19px !important;
+  }
+
+  .shopify-policy__body p,
+  .shopify-policy__body .rte p {
+    font-size: 17.5px !important;
+    line-height: 1.8 !important;
+    margin-bottom: 1rem !important;
+  }
+
+  .shopify-policy__body li,
+  .shopify-policy__body .rte li {
+    font-size: 17px !important;
+    line-height: 1.8 !important;
+    margin-bottom: 10px !important;
+  }
+}
