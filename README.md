@@ -1,64 +1,51 @@
-﻿# novora
+# Novoraa: Shopify Theme
 
-## Project Overview
+Lifestyle, beauty, tech-gadget and home store with a campaign hero, best-seller grid and custom SEO title and description.
 
-This repository contains the Shopify theme source code for **novora**. It is intended for storefront customization, development, maintenance, and reuse.
+**Live:** [https://novoraa.shop/](https://novoraa.shop/)
 
-## Live Store
+![Novoraa storefront](https://raw.githubusercontent.com/Kareem-Mohammed-Stack/Karieemmohamed/main/src/assets/projects/novora.jpg)
 
-[https://novoraa.shop/](https://novoraa.shop/)
+## Built with
 
-## Technology Stack
+- Liquid
+- JSON templates
+- Technical SEO
+- Cart drawer
+- Base theme: Beauty by LuminTheme (Online Store 2.0), customised
 
-- Shopify Liquid
-- HTML and CSS
-- JavaScript
-- Shopify theme JSON templates and configuration
-- Shopify CLI for local preview and development
+## Theme at a glance
 
-## Theme Architecture
+| Sections | Snippets | Templates |
+|---|---|---|
+| 94 | 130 | 38 |
 
-| Directory | Purpose |
-|---|---|
-| ssets/ | Stylesheets, scripts, images, and other static assets |
-| config/ | Theme settings and configuration schema |
-| layout/ | Main page layouts |
-| locales/ | Language and translation files |
-| sections/ | Customizable storefront sections |
-| snippets/ | Reusable Liquid components |
-| 	emplates/ | Page templates and JSON templates |
+## Structure
 
-The exact contents depend on the implementation of this theme.
+```
+assets/     CSS, JavaScript and images
+config/     theme settings schema and data
+layout/     theme.liquid and other layouts
+locales/    translations
+sections/   Online Store 2.0 sections
+snippets/   reusable Liquid partials
+templates/  JSON page templates
+```
 
-## Local Development
+## Local development
 
-1. Install Git and Shopify CLI.
-2. Open the project directory in PowerShell.
-3. Authenticate with Shopify CLI using shopify auth login.
-4. Start a local preview using shopify theme dev.
-5. Test changes using a development store or unpublished theme before publishing.
+Requires [Shopify CLI](https://shopify.dev/docs/api/shopify-cli) and access to a Shopify store.
 
-## Customization
+```bash
+shopify theme dev --store <your-store>.myshopify.com      # local preview with hot reload
+shopify theme check                                     # lint Liquid and JSON
+shopify theme push --unpublished                        # upload as a new unpublished theme
+```
 
-- Update styling and scripts in ssets/.
-- Edit reusable components in snippets/.
-- Modify page layouts in layout/ and 	emplates/.
-- Customize storefront sections in sections/.
-- Review theme settings in config/.
+Changes are previewed on an unpublished theme before going live.
 
-## Testing Checklist
+## Author
 
-- [ ] Verify the live store URL.
-- [ ] Test navigation and collection links.
-- [ ] Test product pages and variant selection.
-- [ ] Verify cart and add-to-cart behavior.
-- [ ] Check mobile and desktop layouts.
-- [ ] Review browser console errors.
-- [ ] Preview changes before publishing.
+**Kareem Mohamed**, Shopify Developer & Front-End Developer
 
-## Security and Maintenance
-
-Do not commit credentials, API tokens, private keys, customer information, or confidential data. Keep local environment files outside version control. Review changes before pushing updates to the repository.
-
----
-Documentation generated for the novora Shopify theme.
+[Portfolio](https://kareem-mohammed-stack.github.io/Karieemmohamed/) · [LinkedIn](https://www.linkedin.com/in/kareem-mohamed-00b921356/) · [GitHub](https://github.com/Kareem-Mohammed-Stack) · [CV (PDF)](https://github.com/Kareem-Mohammed-Stack/professional-cv/raw/main/Kareem_Mohamed_CV.pdf)
